@@ -12,13 +12,13 @@
     GUID = 'bfb73ec7-8d2a-43d9-95e3-9799efce507b'
 
     # Author of this module
-    Author = 'Calvin'
+    Author = 'Calvindd2f'
 
     # Company or vendor of this module
-    CompanyName = 'Calvin'
+    CompanyName = 'Calvindd2f'
 
     # Copyright statement for this module
-    Copyright = '(c) 2026 Calvin. All rights reserved.'
+    Copyright = '(c) 2026 Calvindd2f. All rights reserved.'
 
     # Description of the functionality provided by this module
     Description = 'A binary PowerShell module for fast, cross-platform JSONPath querying with full pipeline integration.'

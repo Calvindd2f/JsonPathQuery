@@ -1,0 +1,6 @@
+* .cache
+.pdb
+.json
+*.log
+\bin
+\obj
