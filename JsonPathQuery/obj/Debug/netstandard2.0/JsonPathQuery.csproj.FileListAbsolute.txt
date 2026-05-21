@@ -1,0 +1,5 @@
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\obj\Debug\netstandard2.0\JsonPathQuery.csproj.AssemblyReference.cache
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\obj\Debug\netstandard2.0\JsonPathQuery.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\obj\Debug\netstandard2.0\JsonPathQuery.AssemblyInfoInputs.cache
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\obj\Debug\netstandard2.0\JsonPathQuery.AssemblyInfo.cs
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\obj\Debug\netstandard2.0\JsonPathQuery.csproj.CoreCompileInputs.cache

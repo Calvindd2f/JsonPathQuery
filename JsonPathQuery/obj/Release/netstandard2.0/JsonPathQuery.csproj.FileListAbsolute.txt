@@ -1,0 +1,14 @@
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\obj\Release\netstandard2.0\JsonPathQuery.csproj.AssemblyReference.cache
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\obj\Release\netstandard2.0\JsonPathQuery.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\obj\Release\netstandard2.0\JsonPathQuery.AssemblyInfoInputs.cache
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\obj\Release\netstandard2.0\JsonPathQuery.AssemblyInfo.cs
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\obj\Release\netstandard2.0\JsonPathQuery.csproj.CoreCompileInputs.cache
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\bin\Release\netstandard2.0\JsonPathQuery.deps.json
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\bin\Release\netstandard2.0\JsonPathQuery.dll
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\bin\Release\netstandard2.0\JsonPathQuery.pdb
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\bin\Release\netstandard2.0\Newtonsoft.Json.dll
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\bin\Release\netstandard2.0\System.Management.Automation.dll
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\obj\Release\netstandard2.0\JsonPath.1AA86A57.Up2Date
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\obj\Release\netstandard2.0\JsonPathQuery.dll
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\obj\Release\netstandard2.0\JsonPathQuery.pdb
+C:\Users\calvi\Source\JsonPathQuery\JsonPathQuery\bin\Release\netstandard2.0\JsonPathQuery.psd1
